@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Reconstruction of Quantized Time Series
-description: Bachelor's thesis, modified manuscript under peer review.
+description: Bachelor's thesis.
 --- 
 
 **[Home](index.md)** | **[Research & Projects](projects.md)** | **[CV](cv.md)** | **[Contact](contact.md)**
